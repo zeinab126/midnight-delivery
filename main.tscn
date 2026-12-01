@@ -3,33 +3,48 @@
 [ext_resource type="PackedScene" uid="uid://cqp0wje8kcb64" path="res://assests/cafe-CV0N-Q2CG.glb" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://bptotjvpufnil" path="res://assests/post-office-DV9E-HX18.glb" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://dqb1y54ujga32" path="res://assests/townhouse2-FFE3-G2N8.glb" id="4_lquwl"]
-[ext_resource type="PackedScene" uid="uid://brpb45xm50qpj" path="res://assests/townhouse-5YTQ-NASB.glb" id="5_7mycd"]
 [ext_resource type="PackedScene" uid="uid://upbk11ttt72y" path="res://assests/townhouse-NZVM-SSDF.glb" id="5_lquwl"]
 [ext_resource type="PackedScene" uid="uid://dyaha3x2do4u8" path="res://assests/primaryschool-XPC9-NPWR.glb" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://clrw3ejbmx2qt" path="res://assests/townhouse1-SRHX-GVBZ.glb" id="7_5vw27"]
+[ext_resource type="PackedScene" uid="uid://dodrvfdlkqp2u" path="res://package.tscn" id="7_272bh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kek77"]
+albedo_color = Color(0.3926106, 0.45300823, 0.27047756, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_ufiyh"]
+material = SubResource("StandardMaterial3D_kek77")
 size = Vector3(95, 2, 100)
 
 [node name="Main" type="Node3D" unique_id=2001302976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46909714, -2.5856342, -1.0374146)
 
 [node name="Cafe" parent="." unique_id=1889341235 instance=ExtResource("2_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.57264, -2.6806622, -24.294556)
 
 [node name="Post Office" parent="." unique_id=2091650210 instance=ExtResource("3_1bvp3")]
-transform = Transform3D(1, 0, 0, 0, 0.999258, -0.038516626, 0, 0.038516626, 0.999258, -58.66509, -2.1989546, 12.026199)
+transform = Transform3D(1, 0, 0, 0, 0.999258, -0.038516626, 0, 0.038516626, 0.999258, -10.046478, -2.555602, -26.910172)
 
 [node name="Townhouse2" parent="." unique_id=1787499834 instance=ExtResource("4_lquwl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32.47557, -2.7631216, -33.21544)
 
 [node name="Townhouse3" parent="." unique_id=850210399 instance=ExtResource("5_lquwl")]
-transform = Transform3D(0.99973124, 0.023183335, 0, -0.023183335, 0.99973124, 0, 0, 0, 1, -60.384785, -2.8239326, 44.93189)
-
-[node name="Townhouse1" parent="." unique_id=662958252 instance=ExtResource("5_7mycd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.802143, -1198.2877, -2688.9849)
+transform = Transform3D(0.99973124, 0.023183335, 0, -0.023183335, 0.99973124, 0, 0, 0, 1, -45.926113, -2.2948055, 44.93189)
 
 [node name="Ground" type="MeshInstance3D" parent="." unique_id=1514588958]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.285347, -4.00007, 9.466476)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.917213, -3.7565079, 11.584662)
 mesh = SubResource("BoxMesh_ufiyh")
 
 [node name="School" parent="." unique_id=1491814506 instance=ExtResource("6_7mycd")]
 transform = Transform3D(0.9999886, -0.004771661, -1.6350656e-05, 0.004771689, 0.9999828, 0.0034265579, 0, -0.003426597, 0.99999416, 4.9937696, -2.8425817, 32.230114)
+
+[node name="Package" parent="." unique_id=1710294309 instance=ExtResource("7_272bh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.814407, -2.5229824, -16.688124)
+
+[node name="Package2" parent="." unique_id=2023201754 instance=ExtResource("7_272bh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.706769, -2.4647157, -16.215767)
+
+[node name="Package3" parent="." unique_id=1915249915 instance=ExtResource("7_272bh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.865404, -2.4647148, -15.790258)
+
+[node name="Townhouse1" parent="." unique_id=935949572 instance=ExtResource("7_5vw27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.59477, -2.4580784, -10.44329)
