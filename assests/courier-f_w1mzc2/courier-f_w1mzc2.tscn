@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="courier-f_w1mzc2.glb" id="1_model"]
+[ext_resource type="Script" path="polymolly_clips.gd" id="2_clips"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
+radius = 0.2263
+height = 1.65
+
+[node name="courier-f_w1mzc2" type="Node3D"]
+script = ExtResource("2_clips")
+once = PackedStringArray("tpose", "relaxed", "jump_start", "jump_land", "roll", "sit_down", "stand_up", "interact", "pick_up", "punch_jab", "hit_chest", "death", "sword_attack")
+metadata/polymolly_recipe = "courier-f"
+metadata/polymolly_core = "0.2.1"
+metadata/polymolly_hash = "sha256:022c40ad2b2a96a98032f110cfc977c7c1cb2dc7d8cbbe37ae985cf128d4abb4"
+metadata/polymolly_size_m = Vector3(1.3822, 1.6896, 0.5419)
+
+[node name="Model" parent="." instance=ExtResource("1_model")]
+
+[node name="Body" type="StaticBody3D" parent="."]
+
+[node name="body_1" type="CollisionShape3D" parent="Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.825, 0)
+shape = SubResource("CapsuleShape3D_1")
+

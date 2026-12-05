@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Midnight Delivery"
-run/main_scene="uid://bl7nemikeajr"
+run/main_scene="uid://barkf20n7gs8o"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
