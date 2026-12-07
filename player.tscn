@@ -20,3 +20,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00826931, 0)
 [node name="Camera3D" type="Camera3D" parent="player1" unique_id=1917053716]
 transform = Transform3D(1, 0, 0, 0, 0.9396926, 0.34202012, 0, -0.34202012, 0.9396926, 0, 3, 6)
 current = true
+
+[node name="CarryPoint" type="Marker3D" parent="player1" unique_id=886510045]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -0.8)
