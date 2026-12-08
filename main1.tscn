@@ -505,22 +505,19 @@ data = PackedVector3Array(-75, 1, 50, 75, 1, 50, -75, -1, 50, 75, 1, 50, 75, -1,
 
 [node name="Node3D" type="Node3D" unique_id=897757854]
 
-[node name="Player" parent="." unique_id=1337672540 instance=ExtResource("1_wk17q")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.104565, -2.5078535, -1.5869732)
-
 [node name="Neighborhood" parent="." unique_id=485829970 instance=ExtResource("1_2lxre")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.878967, 0, 3.1805944)
 
-[node name="material-batch-2" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 1212275510) index="2" unique_id=1920559134]
+[node name="material-batch-2" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 731063208) index="2" unique_id=2077941162]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8888168, -4.020796, 4.0811462)
 
-[node name="material-batch-8" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 1212275510) index="8" unique_id=1867228659]
+[node name="material-batch-8" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 731063208) index="8" unique_id=1120331355]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.33319426, 0)
 
-[node name="material-batch-10" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 1212275510) index="10" unique_id=1335543614]
+[node name="material-batch-10" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 731063208) index="10" unique_id=1801035370]
 visible = false
 
-[node name="Label3D" type="Label3D" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 1212275510) index="11" unique_id=105506295]
+[node name="Label3D" type="Label3D" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 731063208) index="11" unique_id=105506295]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.974945, 1.4801164, 3.859333)
 modulate = Color(0.021434637, 0.021434635, 0.021434633, 1)
 outline_modulate = Color(1, 1, 1, 1)
@@ -528,7 +525,7 @@ text = "1"
 font_size = 200
 outline_size = 45
 
-[node name="DeliveryArea" type="Area3D" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 1212275510) index="12" unique_id=980924524]
+[node name="DeliveryArea" type="Area3D" parent="Neighborhood/street-42/Node/residential-cottage-000100" parent_id_path=PackedInt32Array(485829970, 731063208) index="12" unique_id=980924524]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9239883, 0, 4.439108)
 script = ExtResource("3_wls6j")
 
@@ -536,7 +533,7 @@ script = ExtResource("3_wls6j")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.0353622, 0, 0)
 shape = SubResource("BoxShape3D_g6it6")
 
-[node name="residential-cottage2-000101" type="Node3D" parent="Neighborhood/street-42/Node" parent_id_path=PackedInt32Array(485829970, 1457950005) index="1" unique_id=2024875876]
+[node name="residential-cottage2-000101" type="Node3D" parent="Neighborhood/street-42/Node" parent_id_path=PackedInt32Array(485829970, 8485365) index="1" unique_id=2024875876]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.12568, 0, -72.84508)
 metadata/extras = {
 "preview": {
@@ -1484,7 +1481,7 @@ delivery_number = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.5195313)
 shape = SubResource("BoxShape3D_de8np")
 
-[node name="residential-cottage3-000102" type="Node3D" parent="Neighborhood/street-42/Node" parent_id_path=PackedInt32Array(485829970, 1457950005) index="2" unique_id=382202981]
+[node name="residential-cottage3-000102" type="Node3D" parent="Neighborhood/street-42/Node" parent_id_path=PackedInt32Array(485829970, 8485365) index="2" unique_id=382202981]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.58741, 0, -54.24993)
 metadata/extras = {
 "preview": {
@@ -2430,7 +2427,7 @@ delivery_number = 3
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.2212524)
 shape = SubResource("BoxShape3D_ef55s")
 
-[node name="PostOffice" parent="Neighborhood/street-42/Node" parent_id_path=PackedInt32Array(485829970, 1457950005) index="3" unique_id=2091650210 instance=ExtResource("2_a0dvc")]
+[node name="PostOffice" parent="Neighborhood/street-42/Node" parent_id_path=PackedInt32Array(485829970, 8485365) index="3" unique_id=2091650210 instance=ExtResource("2_a0dvc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.661282, 0, -16.29808)
 
 [node name="Floor" type="MeshInstance3D" parent="." unique_id=632885690]
@@ -2489,6 +2486,9 @@ offset_bottom = 147.03998
 theme_override_font_sizes/font_size = 50
 text = "Congrats You Completed Level 1!
 All 3 packages are delivered!"
+
+[node name="Player" parent="." unique_id=1337672540 instance=ExtResource("1_wk17q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.104565, -2.5078535, -1.5869732)
 
 [editable path="Neighborhood"]
 [editable path="Package2"]
