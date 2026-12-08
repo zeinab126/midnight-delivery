@@ -81,6 +81,7 @@ func delivery_package():
 					print("Delivered:", delivered_count, "/3")
 					get_tree().current_scene.get_node("HUD/DeliveryCounter").text = "Deliveries:" + str(delivered_count) + "/3"
 					if delivered_count == 3:
+						get_tree().current_scene.get_node("HUD/TimerPanel").finish_deliveries()
 						print ("You have completed the level!!!")
 						get_tree().current_scene.get_node("HUD/LevelComplete").show()
 						return

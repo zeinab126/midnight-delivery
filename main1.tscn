@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bptotjvpufnil" path="res://assests/post-office-DV9E-HX18.glb" id="2_a0dvc"]
 [ext_resource type="Script" uid="uid://br6phuwnas8y1" path="res://delivery_area.gd" id="3_wls6j"]
 [ext_resource type="PackedScene" uid="uid://dodrvfdlkqp2u" path="res://package.tscn" id="4_1vgu0"]
+[ext_resource type="Script" uid="uid://bkgf7ekuo6qt0" path="res://delivery_timer.gd" id="5_wcpbv"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g6it6"]
 size = Vector3(3, 2, 3)
@@ -2494,6 +2495,21 @@ offset_bottom = 147.03998
 theme_override_font_sizes/font_size = 50
 text = "Congrats You Completed Level 1!
 All 3 packages are delivered!"
+
+[node name="DeliveryTimer" type="Timer" parent="HUD" unique_id=238972380]
+
+[node name="TimerPanel" type="VBoxContainer" parent="HUD" unique_id=781310816]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_wcpbv")
+
+[node name="TimeLabel" type="Label" parent="HUD/TimerPanel" unique_id=1227518955]
+layout_mode = 2
+text = "2:00 mins"
+
+[node name="PlayAgain" type="Button" parent="HUD/TimerPanel" unique_id=438129631]
+layout_mode = 2
+text = "Play again"
 
 [node name="Player" parent="." unique_id=1337672540 instance=ExtResource("1_wk17q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.104565, -2.5078535, -1.5869732)
