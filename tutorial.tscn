@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://cnvjth0x4jqrg"]
+
+[ext_resource type="Script" uid="uid://cidn6ilw0rmmp" path="res://tutorial.gd" id="1_7n6eb"]
+
+[node name="tutorial" type="Control" unique_id=702402161]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7n6eb")
+
+[node name="backround" type="ColorRect" parent="." unique_id=989164132]
+layout_mode = 0
+offset_right = 1172.0
+offset_bottom = 661.0
+color = Color(0.0627451, 0.10980392, 0.1882353, 1)
+
+[node name="title" type="Label" parent="." unique_id=338225949]
+layout_mode = 0
+offset_left = 323.0
+offset_top = 10.0
+offset_right = 794.0
+offset_bottom = 79.0
+theme_override_font_sizes/font_size = 50
+text = "MidNight Delivery "
+vertical_alignment = 1
+
+[node name="instructions" type="Label" parent="." unique_id=162152651]
+layout_mode = 0
+offset_left = -35.0
+offset_top = 81.0
+offset_right = 1187.0
+offset_bottom = 663.0
+theme_override_font_sizes/font_size = 26
+text = "HOW TO PLAY
+Pick up all the packages from the post office
+Deliver each package to it's correct house 
+
+CONTROLS
+Arrow Keys-Move 
+Spacebar- Jump
+Shift E- To pick up packages 
+Shift F- To deliver packages
+
+***Make Sure you are directly at the front door in order to sucesfully deliver the packages 
+
+Complete all three deliveries to win!!! "
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="." unique_id=1263722973]
+layout_mode = 0
+offset_left = 414.0
+offset_top = 591.0
+offset_right = 791.0
+offset_bottom = 638.0
+theme_override_font_sizes/font_size = 28
+text = "Start The Game "
